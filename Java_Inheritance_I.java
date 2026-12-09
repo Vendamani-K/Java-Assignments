@@ -1,5 +1,4 @@
 
-
 class Animal{
 	void walk()
 	{
