@@ -1,5 +1,4 @@
 
-//Write your code here
 class Arithmetic
 {
     int add(int a,int b)
@@ -10,7 +9,6 @@ class Arithmetic
 class Adder extends Arithmetic{
     
 }
-
 
 public class Java_Inheritance_II{
     public static void main(String []args){
